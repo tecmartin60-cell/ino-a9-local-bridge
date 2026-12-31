@@ -182,4 +182,4 @@ This project is released under the [Zero-Clause BSD license](LICENSE): use,
 copy, modify, or distribute it for any purpose, with or without fee. Attribution
 is appreciated but not required.
 
-Only analyze devices and networks you own or are authorized to test.
+Only analyze devices and networks you own or are authorized to test
